@@ -1,6 +1,6 @@
 # Modelo Lógico
 
-[Início](../00-main/Home) · [English](../../en/homeworks/03-model/EN-07-Logical-Model)
+[Início](Home) · [English](EN-07-Logical-Model)
 
 > **Situação:** em elaboração.
 

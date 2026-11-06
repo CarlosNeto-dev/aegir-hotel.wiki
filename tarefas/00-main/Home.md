@@ -4,7 +4,7 @@ O **Aegir** é um hotel fictício de luxo, de frente para o mar, no litoral da B
 
 O projeto é um trabalho de equipe da disciplina de Análise e Projeto de Sistemas da **UNIESP**. A plataforma permite que o hóspede consulte acomodações, faça reservas e pague por PIX sozinho, e dá ao recepcionista ferramentas para gerenciar reservas, check-in e check-out. Um agente de IA atende o cliente pelo chat, cita as fontes que usou e pode transferir o atendimento para um recepcionista.
 
-[English version](../../en/homeworks/00-main/EN-Home)
+[English version](EN-Home)
 
 ## O hotel
 
@@ -40,10 +40,10 @@ O projeto é um trabalho de equipe da disciplina de Análise e Projeto de Sistem
 
 ## Por onde começar
 
-1. [Requisitos Funcionais](../01-requisitos/01-Requisitos-Funcionais): o que o sistema faz.
-2. [Requisitos Não Funcionais](../01-requisitos/02-Requisitos-Nao-Funcionais): como ele deve se comportar (desempenho, segurança, disponibilidade, LGPD).
-3. Diagramas: [casos de uso](../02-diagramas/03-Diagrama-de-Casos-de-Uso), [classes](../02-diagramas/04-Diagrama-de-Classes) e [atividades](../02-diagramas/05-Diagrama-de-Atividades).
-4. [Modelo conceitual](../03-modelagem/06-Modelo-Conceitual) e [modelo lógico](../03-modelagem/07-Modelo-Logico).
+1. [Requisitos Funcionais](01-Requisitos-Funcionais): o que o sistema faz.
+2. [Requisitos Não Funcionais](02-Requisitos-Nao-Funcionais): como ele deve se comportar (desempenho, segurança, disponibilidade, LGPD).
+3. Diagramas: [casos de uso](03-Diagrama-de-Casos-de-Uso), [classes](04-Diagrama-de-Classes) e [atividades](05-Diagrama-de-Atividades).
+4. [Modelo conceitual](06-Modelo-Conceitual) e [modelo lógico](07-Modelo-Logico).
 
 ## Como ler os requisitos
 

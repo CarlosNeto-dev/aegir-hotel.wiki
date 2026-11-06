@@ -1,6 +1,6 @@
 # Non-Functional Requirements
 
-[Home](../00-main/EN-Home) · [Português](../../../tarefas/01-requisitos/02-Requisitos-Nao-Funcionais)
+[Home](EN-Home) · [Português](02-Requisitos-Nao-Funcionais)
 
 Non-functional requirements describe **how** the system must behave: performance, security, availability and compliance.
 

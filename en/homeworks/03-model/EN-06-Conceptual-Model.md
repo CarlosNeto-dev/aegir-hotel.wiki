@@ -1,6 +1,6 @@
 # Conceptual Model
 
-[Home](../00-main/EN-Home) · [Português](../../../tarefas/03-modelagem/06-Modelo-Conceitual)
+[Home](EN-Home) · [Português](06-Modelo-Conceitual)
 
 > **Status:** in progress.
 

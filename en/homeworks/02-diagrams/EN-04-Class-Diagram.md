@@ -1,6 +1,6 @@
 # Class Diagram
 
-[Home](../00-main/EN-Home) · [Português](../../../tarefas/02-diagramas/04-Diagrama-de-Classes)
+[Home](EN-Home) · [Português](04-Diagrama-de-Classes)
 
 > **Status:** under review.
 
@@ -26,4 +26,4 @@ _The diagram will be added here._
 
 ## Related requirements
 
-Every class should be traceable to at least one requirement on the [Functional Requirements](../01-requirements/EN-01-Functional-Requirements) page.
+Every class should be traceable to at least one requirement on the [Functional Requirements](EN-01-Functional-Requirements) page.

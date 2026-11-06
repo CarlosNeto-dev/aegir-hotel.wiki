@@ -1,6 +1,6 @@
 # Diagrama de Atividades
 
-[Início](../00-main/Home) · [English](../../en/homeworks/02-diagrams/EN-05-Activity-Diagram)
+[Início](Home) · [English](EN-05-Activity-Diagram)
 
 > **Situação:** em revisão.
 

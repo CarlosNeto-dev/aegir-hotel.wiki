@@ -1,6 +1,6 @@
 # Diagrama de Classes
 
-[Início](../00-main/Home) · [English](../../en/homeworks/02-diagrams/EN-04-Class-Diagram)
+[Início](Home) · [English](EN-04-Class-Diagram)
 
 > **Situação:** em revisão.
 
@@ -26,4 +26,4 @@ _O diagrama será adicionado aqui._
 
 ## Requisitos relacionados
 
-Todas as classes devem poder ser rastreadas até pelo menos um requisito da página de [Requisitos Funcionais](../01-requisitos/01-Requisitos-Funcionais).
+Todas as classes devem poder ser rastreadas até pelo menos um requisito da página de [Requisitos Funcionais](01-Requisitos-Funcionais).

@@ -1,6 +1,6 @@
 # Requisitos Funcionais
 
-[Início](../00-main/Home) · [English](../../en/homeworks/01-requirements/EN-01-Functional-Requirements)
+[Início](Home) · [English](EN-01-Functional-Requirements)
 
 ## Contexto
 

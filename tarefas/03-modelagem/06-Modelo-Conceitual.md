@@ -1,6 +1,6 @@
 # Modelo Conceitual
 
-[Início](../00-main/Home) · [English](../../en/homeworks/03-model/EN-06-Conceptual-Model)
+[Início](Home) · [English](EN-06-Conceptual-Model)
 
 > **Situação:** em elaboração.
 

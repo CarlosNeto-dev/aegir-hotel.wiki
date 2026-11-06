@@ -1,6 +1,6 @@
 # Use Case Diagram
 
-[Home](../00-main/EN-Home) · [Português](../../../tarefas/02-diagramas/03-Diagrama-de-Casos-de-Uso)
+[Home](EN-Home) · [Português](03-Diagrama-de-Casos-de-Uso)
 
 > **Status:** the diagram is under review. The actors and use cases below are already defined.
 

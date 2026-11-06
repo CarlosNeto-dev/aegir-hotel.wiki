@@ -1,6 +1,6 @@
 # Logical Model
 
-[Home](../00-main/EN-Home) · [Português](../../../tarefas/03-modelagem/07-Modelo-Logico)
+[Home](EN-Home) · [Português](07-Modelo-Logico)
 
 > **Status:** in progress.
 

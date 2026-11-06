@@ -1,6 +1,6 @@
 # Diagrama de Casos de Uso
 
-[Início](../00-main/Home) · [English](../../en/homeworks/02-diagrams/EN-03-Use-Case-Diagram)
+[Início](Home) · [English](EN-03-Use-Case-Diagram)
 
 > **Situação:** o diagrama está em revisão. Os atores e os casos de uso abaixo já estão definidos.
 

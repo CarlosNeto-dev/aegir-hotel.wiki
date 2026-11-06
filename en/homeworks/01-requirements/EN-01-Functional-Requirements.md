@@ -1,6 +1,6 @@
 # Functional Requirements
 
-[Home](../00-main/EN-Home) · [Português](../../../tarefas/01-requisitos/01-Requisitos-Funcionais)
+[Home](EN-Home) · [Português](01-Requisitos-Funcionais)
 
 ## Context
 

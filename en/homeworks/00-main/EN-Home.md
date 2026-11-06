@@ -4,7 +4,7 @@
 
 The project is a team assignment for the Systems Analysis and Design course at **UNIESP**. The platform lets guests browse accommodations, book and pay via PIX on their own, and gives the receptionist tools to manage bookings, check-in and check-out. An AI agent serves the customer through chat, cites the sources it used, and can hand the conversation over to a receptionist.
 
-[Versão em português](../../../tarefas/00-main/Home)
+[Versão em português](Home)
 
 ## The hotel
 
@@ -40,10 +40,10 @@ The project is a team assignment for the Systems Analysis and Design course at *
 
 ## Where to start
 
-1. [Functional Requirements](../01-requirements/EN-01-Functional-Requirements): what the system does.
-2. [Non-Functional Requirements](../01-requirements/EN-02-Non-Functional-Requirements): how it must behave (performance, security, availability, LGPD).
-3. Diagrams: [use case](../02-diagrams/EN-03-Use-Case-Diagram), [class](../02-diagrams/EN-04-Class-Diagram) and [activity](../02-diagrams/EN-05-Activity-Diagram).
-4. [Conceptual model](../03-model/EN-06-Conceptual-Model) and [logical model](../03-model/EN-07-Logical-Model).
+1. [Functional Requirements](EN-01-Functional-Requirements): what the system does.
+2. [Non-Functional Requirements](EN-02-Non-Functional-Requirements): how it must behave (performance, security, availability, LGPD).
+3. Diagrams: [use case](EN-03-Use-Case-Diagram), [class](EN-04-Class-Diagram) and [activity](EN-05-Activity-Diagram).
+4. [Conceptual model](EN-06-Conceptual-Model) and [logical model](EN-07-Logical-Model).
 
 ## How to read the requirements
 

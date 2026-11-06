@@ -1,6 +1,6 @@
 # Requisitos Não Funcionais
 
-[Início](../00-main/Home) · [English](../../en/homeworks/01-requirements/EN-02-Non-Functional-Requirements)
+[Início](Home) · [English](EN-02-Non-Functional-Requirements)
 
 Os requisitos não funcionais descrevem **como** o sistema deve se comportar: desempenho, segurança, disponibilidade e conformidade.
 

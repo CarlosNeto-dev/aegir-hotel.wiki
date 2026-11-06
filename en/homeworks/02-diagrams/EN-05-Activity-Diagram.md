@@ -1,6 +1,6 @@
 # Activity Diagram
 
-[Home](../00-main/EN-Home) · [Português](../../../tarefas/02-diagramas/05-Diagrama-de-Atividades)
+[Home](EN-Home) · [Português](05-Diagrama-de-Atividades)
 
 > **Status:** under review.
 
